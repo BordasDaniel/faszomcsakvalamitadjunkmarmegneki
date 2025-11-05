@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Októberi Mérföldkő Előadás 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation">
+        <!-- Progress Bar -->
+        <div class="progress-bar" id="progressBar"></div>
+        
+        <!-- Slide Counter -->
+        <div class="slide-counter" id="slideCounter">1 / 11</div>
+
+        <!-- Navigation Arrows -->
+        <div class="nav-arrows">
+            <div class="nav-arrow left" id="prevArrow" role="button" aria-label="Előző dia">‹</div>
+            <div class="nav-arrow right" id="nextArrow" role="button" aria-label="Következő dia">›</div>
+        </div>
+
+        <!-- Slide 1: Title Slide -->
+        <div class="slide active" data-slide="1">
+            <div class="slide-content">
+                <span class="slide-icon">🎬</span>
+                <h1 class="slide-title"><span style="color: var(--color-primary);">Könyvkocka project 2025</span> <span class="title-note">(nem végleges név)</span></h1>
+                <p class="slide-subtitle">Októberi mérföldkő Előadás</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Project Overview -->
+        <div class="slide" data-slide="2">
+            <div class="slide-content">
+                <h2 class="slide-title">🎬 Projektünk</h2>
+                <ul class="bullet-list">
+                    <li>Netflix-inspirált streaming platform</li>
+                    <li>Filmek, sorozatok, könyvek egyaránt</li>
+                    <li>Ingyenes és prémium tartalom</li>
+                    <li>Választás könyv és film között</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 3: Tech Stack -->
+        <div class="slide" data-slide="3">
+            <div class="slide-content">
+                <h2 class="slide-title">⚙️ Technológiai Stack</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3 class="card-title">💻 Frontend</h3>
+                        <p class="card-content">HTML, CSS, JavaScript<br>Bootstrap</p>
+                        <span class="card-status">Folyamatban</span>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-title">⚡ Backend</h3>
+                        <p class="card-content">ASP.NET<br>REST API</p>
+                        <span class="card-status">Tervezés</span>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-title">🗄️ Adatbázis</h3>
+                        <p class="card-content">MySQL<br><br></p>
+                        <span class="card-status">Kezdetleges</span>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-title">🛠️ Eszközök</h3>
+                        <p class="card-content">GitHub, Trello<br>VS Code</p>
+                        <span class="card-status">Aktív</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Frontend Development -->
+        <div class="slide" data-slide="4">
+            <div class="slide-content">
+                <h2 class="slide-title" style="margin-bottom: var(--space-32);">Frontend Fejlesztés</h2>
+                <div class="frontend-layout">
+                    <div class="frontend-left">
+                        <span class="slide-icon">💻</span>
+                        <div class="progress-container">
+                            <div class="progress-circle">
+                                <div class="progress-inner">67%</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="frontend-right">
+                        <ul class="bullet-list">
+                            <li>HTML5/CSS3/JavaScript/Bootstrap alapú reszponzív felület</li>
+                            <li>Média: beágyazott iframe videó és PDF-nézet, 16:9 arány, mobilbarát elrendezés.</li>
+                            <li>Áttetsző, elmosott panelek, arany/középtónusú akcentus dizájn</li>
+                            <li>Interaktív elemek: modalok, dinamikus listák, szűrők, helyi tárolásos kommentrendszer.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Database -->
+        <div class="slide" data-slide="5">
+            <div class="slide-content">
+                <h2 class="slide-title">🗄️ Adatbázis</h2>
+                <div class="status-badge">Kezdetleges</div>
+                <ul class="bullet-list">
+                    <li>Tervezési fázis</li>
+                    <li>Kapcsolatok meghatározása</li>
+                    <li>Tesztadatok előkészítése</li>
+                    <li>Hamarosan teljes fejlesztés</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 6: Backend -->
+        <div class="slide" data-slide="6">
+            <div class="slide-content">
+                <h2 class="slide-title">⚡ Backend</h2>
+                <div class="status-badge">Tanulási fázis</div>
+                <ul class="bullet-list">
+                    <li>ASP.NET alapok elsajátítása</li>
+                    <li>REST API tervezés</li>
+                    <li>Hamarosan kezdés a fejlesztésben</li>
+                    <li>Integráció a Frontenddel</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 7: Teamwork -->
+        <div class="slide" data-slide="7">
+            <div class="slide-content">
+                <h2 class="slide-title">👥 Csapatmunka &amp; Eszközök</h2>
+                <div class="team-grid"> 
+                    <div class="team-section">
+                        <h3>🔧 GitHub</h3>
+                        <p>Verziókezelés és kód menedzsment</p>
+                        <a href="https://github.com/bordasdaniel/IKTProject2025" target="_blank" class="btn">GitHub repo</a>
+                    </div>
+                    <div class="team-section">
+                        <h3>📋 Trello</h3>
+                        <p>Projekt feladatok és ütemezés</p>
+                        <a href="https://trello.com/w/iskolaiiktproject" target="_blank" class="btn">Trello tábla</a>
+                    </div>
+                </div>
+                <ul class="bullet-list" style="margin-top: var(--space-32);">
+                    <li><span class="highlight-text">Frontend Fejlesztő</span> - Bordás Dániel</li>
+                    <li><span class="highlight-text">Backend Fejlesztő</span> - Dudás Ádám</li>
+                    <li><span class="highlight-text">Adatbázis Kezelő</span> - Mihalik Hanna</li>
+                </ul>
+                
+            </div>
+        </div>
+
+
+        <!-- Slide 8: Demo Button -->
+        <div class="slide" data-slide="11">
+            <div class="slide-content">
+                <h2 class="slide-title">🚀 Jövőbeli Tervek</h2>
+                <div class="plans-sections">
+                    <div class="plan-section">
+                        <h3>⚡ Backend Fejlesztés</h3>
+                        <ul>
+                            <li>ASP.NET fejlesztés teljes implementációja</li>
+                            <li>REST API végpontok létrehozása</li>
+                            <li>Felhasználói authentikáció rendszer</li>
+                        </ul>
+                    </div>
+                    <div class="plan-section">
+                        <h3>🗄️ Adatbázis</h3>
+                        <ul>
+                            <li>Adatbázis szerkezetének finalizálása</li>
+                            <li>Éles adatok feltöltése</li>
+                            <li>Optimalizálás és indexelés</li>
+                        </ul>
+                    </div>
+                    <div class="plan-section">
+                        <h3>✅ Integráció &amp; Tesztelés</h3>
+                        <ul>
+                            <li>Frontend-Backend integráció</li>
+                            <li>Egységtesztek (XUnit/Jest)</li>
+                            <li>Funkcionális tesztek (Selenium)</li>
+                        </ul>
+                    </div>
+                    <div class="plan-section">
+                        <h3>📱 Frontend Fejlesztés</h3>
+                        <ul>
+                            <li>Tablet reszponzívitás</li>
+                            <li>Dizájn egységesítése</li>
+                            <li>További oldalakkal való kibővítés</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+               <!-- Slide 9: Future Plans -->
+             <div class="slide" data-slide="9">
+            <div class="slide-content">
+                <span class="slide-icon">🎥</span>
+                <h2 class="slide-title">Demó</h2>
+                <p class="slide-subtitle">Frontend Bemutató</p>
+                <div class="demo-container">
+                    <a href="https://bordasdaniel.github.io/IKTProject2025/Frontend/index.html" target="_blank" class="demo-btn">Demó megtekintése</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Thank You -->
+        <div class="slide" data-slide="10">
+            <div class="slide-content">
+                <span class="slide-icon">✨</span>
+                <h1 class="slide-title">Köszönjük a figyelmet!</h1>
+            </div>
+        </div>
+
+        <!-- Navigation Dots -->
+        <div class="nav-dots" id="navDots"></div>
+
+      
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
